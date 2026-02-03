@@ -1,0 +1,31 @@
+//Factorial
+
+int factorial(int n)
+{
+    if(n == 0)
+        return 1;
+
+    return n * factorial(n-1);
+}
+
+//Fibonacci
+
+int fib(int n)
+{
+    if(n < = 1)
+        reutrn 1
+
+    return fib(n-1) + fib(n-2);
+}
+
+//Tower of Hanoi
+
+  FROM         USING        TO
+--------      -------     -------
+
+void toh(int n, int from, int using, int to)
+{
+    toh(n-1, from, to, using);
+    printf("Move 1 plate from %d to %d",from, to);
+    toh(n-1, using, from, to);
+}
